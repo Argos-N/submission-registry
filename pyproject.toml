@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "submission-registry"
+version = "0.1.0"
+description = "Append-only submission registry with duplicate detection for contests, events, and applications"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["registry", "deduplication", "submissions", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+submission-registry = "submission_registry.cli:main"
+
+[tool.setuptools]
+packages = ["submission_registry"]
